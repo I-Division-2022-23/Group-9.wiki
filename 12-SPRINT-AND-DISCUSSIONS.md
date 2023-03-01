@@ -21,6 +21,14 @@ Scrum master: Akshay.v.l
 photo:![circuit](https://user-images.githubusercontent.com/120305071/222163309-96a7a6b2-54f8-4fdc-92a3-0a983582c699.jpg)
 # Sprint-3
 
+
+
+
+
+
+
+
+
 Scrum work: Coding
 
 Scrum master: Suma
