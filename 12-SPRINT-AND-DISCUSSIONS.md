@@ -35,3 +35,8 @@ Scrum work:
 Scrum master:
 
 photo:
+
+Title Name of the Team:
+
+# Abstract:
+
