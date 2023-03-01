@@ -18,9 +18,11 @@ Scrum work: Circuit connection
 
 Scrum master: Akshay.v.l
 
-photo:![circuit](https://user-images.githubusercontent.com/120305071/222163309-96a7a6b2-54f8-4fdc-92a3-0a983582c699.jpg)
-# Sprint-3
+photo: 
+ 
+<img src="https://user-images.githubusercontent.com/120305071/222163309-96a7a6b2-54f8-4fdc-92a3-0a983582c699.jpg" height="150" width="150">
 
+# Sprint-3
 
 
 
