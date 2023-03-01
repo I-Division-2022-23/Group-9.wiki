@@ -8,35 +8,35 @@ Design a semi-automatic and semi-metallic machine/robot, which is battery powere
 
 Scrum work :LAZER CUTTING
 
-Scrum master:
+Scrum master: Sai pavan
 
 Photo:
 
 # sprint-2
 
-Scrum work:
+Scrum work: Circuit connection
 
-Scrum master:
+Scrum master: Akshay.v.l
 
 photo:
 
 # Sprint-3
 
-Scrum work:
+Scrum work: Coding
 
-Scrum master:
+Scrum master: Suma
 
 photo:
 
 # Sprint-4
 
-Scrum work:
+Scrum work: App Build 
 
-Scrum master:
+Scrum master: Snehal
 
 photo:
 
-Title Name of the Team:
+Title Name of the Team: Unbeaten
 
 # Abstract:
 
