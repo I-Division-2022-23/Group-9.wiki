@@ -33,7 +33,7 @@ photo:
 
 
 
-Scrum work: modul
+Scrum work: Assumble
 
 Scrum master: Suma
 
