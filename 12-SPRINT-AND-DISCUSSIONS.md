@@ -12,7 +12,7 @@ Scrum master: Sai pavan
 
 Photo:
  
-<img src="https://user-images.githubusercontent.com/120305071/222216808-b2d761e9-38bd-48c9-b332-46825edd70f4.jpg"height="150" width="150">
+<img src="https://user-images.githubusercontent.com/120305071/222216808-b2d761e9-38bd-48c9-b332-46825edd70f4.jpg" height="150" width="150">
 
 # sprint-2
 
@@ -33,7 +33,7 @@ photo:
 
 
 
-Scrum work: Coding
+Scrum work: modul
 
 Scrum master: Suma
 
