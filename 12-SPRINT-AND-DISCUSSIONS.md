@@ -37,7 +37,7 @@ Scrum work: Assumble
 
 Scrum master: Suma
 
-photo:
+<img src="https://user-images.githubusercontent.com/120305071/222376286-636fe5c4-a51a-4672-a220-874d24e6f646.jpg" height="150" width="150">
 
 # Sprint-4
 
