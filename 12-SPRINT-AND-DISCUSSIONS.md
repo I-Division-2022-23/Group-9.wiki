@@ -47,8 +47,7 @@ Scrum master: Snehal
 
 photo:
 
-
-<img scr="https://user-images.githubusercontent.com/120305071/222376859-a15fc60c-b8c5-444a-b6da-5bc89fe9dec9.jpg" height="150" width="150">
+<img src="https://user-images.githubusercontent.com/120305071/222376859-a15fc60c-b8c5-444a-b6da-5bc89fe9dec9.jpg" height="150" width="150">
 
 
 Title Name of the Team: Unbeaten
